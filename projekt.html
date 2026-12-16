@@ -28,25 +28,25 @@
 <body>
 <header>
   <!-- F: tytuł projektu i Twoje imię i nazwisko -->
-  <h1>TU WPISZ TYTUŁ PROJEKTU</h1>
-  <p>Imię Nazwisko · projekt XX · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
+  <h1>Zajęcia 3</h1>
+  <p>Patryk Trzeciak · projekt 16 · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
 </header>
 <main>
 
   <h2>Dane wariantu</h2>
   <!-- F: przepisz z pliku opis_XX.txt -->
   <table>
-    <tr><td>Układ (podparcie i obciążenie)</td><td>TU WPISZ</td></tr>
-    <tr><td>Wymiary L × B × H</td><td>TU WPISZ mm</td></tr>
-    <tr><td>Materiał</td><td>TU WPISZ</td></tr>
-    <tr><td>Obciążenie</td><td>F = TU WPISZ N</td></tr>
+    <tr><td>Układ (podparcie i obciążenie)</td><td>wspornik, siła skupiona na wolnym końcu (w dół)</td></tr>
+    <tr><td>Wymiary L × B × H</td><td> L = 180 mm (x), B = 10 mm (y), H = 16 mm (z) </td></tr>
+    <tr><td>Materiał</td><td>aluminium 6061 (E = 70000 MPa, ν = 0.33, granica plastyczności ok. 240 MPa)</td></tr>
+    <tr><td>Obciążenie</td><td>F = 250 N</td></tr>
   </table>
 
   <h2>Model 1 — naprężenia w scenie</h2>
   <!-- F: wpisz numer swojego projektu zamiast XX w ios-src -->
   <model-viewer
     src="projekt_scena.glb"
-    ios-src="projekt_XX.usdz"
+    ios-src="projekt_16.usdz"
     alt="Belka z mapą naprężeń von Misesa, utwierdzeniem i obciążeniem"
     ar
     ar-modes="scene-viewer quick-look webxr"
@@ -59,11 +59,11 @@
   </model-viewer>
 
   <!-- F: wpisz numer swojego projektu zamiast XX -->
-  <div class="legend"><img src="legenda_XX.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
+  <div class="legend"><img src="legenda_16.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
 
   <!-- F: dwa-trzy zdania własnymi słowami -->
-  <div class="info"><b>Przewidywanie:</b> TU WPISZ — gdzie spodziewałem(-am) się maksimum naprężeń i dlaczego.</div>
-  <div class="info"><b>Wynik:</b> TU WPISZ — gdzie jest maksimum według obliczeń i czy zgadza się z przewidywaniem.</div>
+  <div class="info"><b>Przewidywanie:</b> Maksymalnych napręrzeń spodziewam się przy ścianie poniewwarz tam belka nie morze się ruszyć</div>
+  <div class="info"><b>Wynik:</b> Maksimum jest przy ścianie</div>
 
   <h2>Model 2 — animacja ugięcia (przemieszczenia ×TU WPISZ)</h2>
   <model-viewer
@@ -82,9 +82,9 @@
   <h2>Ocena wytrzymałości</h2>
   <!-- G: wartości z części G karty -->
   <table>
-    <tr><td>Największe naprężenie σ<sub>max</sub> (z legendy)</td><td>TU WPISZ MPa</td></tr>
-    <tr><td>Granica plastyczności R<sub>e</sub> (z opisu)</td><td>TU WPISZ MPa</td></tr>
-    <tr><td>Współczynnik bezpieczeństwa n = R<sub>e</sub> / σ<sub>max</sub></td><td>TU WPISZ</td></tr>
+    <tr><td>Największe naprężenie σ<sub>max</sub> (z legendy)</td><td>108 MPa</td></tr>
+    <tr><td>Granica plastyczności R<sub>e</sub> (z opisu)</td><td>240 MPa</td></tr>
+    <tr><td>Współczynnik bezpieczeństwa n = R<sub>e</sub> / σ<sub>max</sub></td><td>2,22</td></tr>
     <tr><td>Prawdziwe największe ugięcie</td><td>TU WPISZ mm</td></tr>
   </table>
   <div class="info"><b>Wniosek:</b> TU WPISZ — czy belka jest bezpieczna i co zmienić, żeby n było większe.</div>
